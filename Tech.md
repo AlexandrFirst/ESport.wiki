@@ -13,7 +13,7 @@ _**Backend**_ of this project contains 6 services
 - [Streaming service](https://github.com/AlexandrFirst/ESport/tree/master/StreamingService)
   - Technologies: C#, ASP.NET Core 6, EF Core, MSSQL Server, [Kurento Media Server](https://doc-kurento.readthedocs.io/en/latest/user/intro.html), SignalR
 - [Message service](https://github.com/AlexandrFirst/ESport/tree/master/MessageService)
-  - Technologies: C#, ASP.NET Core 6, SendGrid
+  - Technologies: C#, ASP.NET Core 6, [SendGrid](https://sendgrid.com/)
 
 _**Frontend**_ contains of two parts:
 
@@ -32,6 +32,12 @@ _Competition_ contains logic for conducting sport events
 
 _Userworkflow_ contains main api for managing staff, its timetable and other related entities (like exercises for trainees, gyms information and so on)
 
+_Streaming service_ is responsible for setting up streams and their recordings. Implemented with [Kurento Media Server](https://doc-kurento.readthedocs.io/en/latest/user/intro.html) and SignalR. For storing recorder videos _Google Cloud Storage_ is used
 
+_Message Service_ is used for sending emails to users. [SendGrid](https://sendgrid.com/) is chosen as an email service provider
+
+---
+
+_Frontend_ is written with **NestJs** as the main view and **Angular 15** as the _event streaming_ part. For protecting frontend from bots and spam _Google captcha V3_ is used
 
 # Deploy
