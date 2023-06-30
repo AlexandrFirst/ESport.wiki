@@ -1,1 +1,1 @@
-Welcome to the ESport wiki!
+# Wiki for ESport - the management system for sports organisations
