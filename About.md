@@ -1,4 +1,4 @@
-# Goal
+## Goal
 
 This project focuses on the efficient management of sports organizations, specifically handling sport events, timetables, and related tasks. In addition to its core functionalities, the system offers advanced features for live streaming and recording of sport events.
 
@@ -7,6 +7,7 @@ This project focuses on the efficient management of sports organizations, specif
 * Organising sport events (in progress)
 * Streaming and recording sport events
 * Organizing trainings (in progress)
+
 ## Demo
 
 ### Login demo
