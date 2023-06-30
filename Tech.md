@@ -1,6 +1,6 @@
 # Architecture
 
-_**Backend **_of this project contains 6 microservices
+_**Backend **_ of this project contains 6 microservices
 
 - [Identity](https://github.com/AlexandrFirst/ESport/tree/master/IdentityV2)
   - Technologies: C#, ASP.NET Core 6, EF Core, MSSQL Server
