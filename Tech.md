@@ -49,3 +49,6 @@ The general component diagram
 ![image](https://github.com/AlexandrFirst/ESport/assets/50964369/e07206bb-5082-4065-8526-aff7f0f5c242)
 
 # Deploy
+
+For building and assembling the application we use docker-compose. Add images can be found in [deploy](https://github.com/AlexandrFirst/ESport/tree/master/deploy) folder. Docker compose file for production - [docker-compose.yaml](https://github.com/AlexandrFirst/ESport/blob/master/docker-compose.yml) and for [local](https://github.com/AlexandrFirst/ESport/blob/master/docker-compose-local.yml) environment
+> To run locally you have to generate local certificates and place them near the usual ones (they can be found in .cerf folders in each of the projects)
