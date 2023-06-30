@@ -1,6 +1,6 @@
 # Architecture
 
-Backend of this project contains 6 microservices
+_**Backend **_of this project contains 6 microservices
 
 - [Identity](https://github.com/AlexandrFirst/ESport/tree/master/IdentityV2)
   - Technologies: C#, ASP.NET Core 6, EF Core, MSSQL Server
@@ -15,7 +15,7 @@ Backend of this project contains 6 microservices
 - [Message service](https://github.com/AlexandrFirst/ESport/tree/master/MessageService)
   - Technologies: C#, ASP.NET Core 6, SendGrid
 
-Frontend contains of two parts:
+_**Frontend**_ contains of two parts:
 
 - [Web frontend (main part)](https://github.com/AlexandrFirst/ESport/tree/master/esport.ui2)
   - Technologies: NestJs, GoogleCaptchaV3
