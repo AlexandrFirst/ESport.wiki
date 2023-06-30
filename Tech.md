@@ -1,6 +1,6 @@
 # Architecture
 
-_**Backend**_ of this project contains 6 microservices
+_**Backend**_ of this project contains 6 services
 
 - [Identity](https://github.com/AlexandrFirst/ESport/tree/master/IdentityV2)
   - Technologies: C#, ASP.NET Core 6, EF Core, MSSQL Server
@@ -23,5 +23,15 @@ _**Frontend**_ contains of two parts:
   - Technologies: Angular 15
 
 ## Details
+
+_Identity_ is responsible for authorization and authentication
+
+_Gateway_ - for authenticating/authorising requests and redirecting them to other services
+
+_Competition_ contains logic for conducting sport events
+
+_Userworkflow_ contains main api for managing staff, its timetable and other related entities (like exercises for trainees, gyms information and so on)
+
+
 
 # Deploy
