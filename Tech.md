@@ -40,4 +40,12 @@ _Message Service_ is used for sending emails to users. [SendGrid](https://sendgr
 
 _Frontend_ is written with **NestJs** as the main view and **Angular 15** as the _event streaming_ part. For protecting frontend from bots and spam _Google captcha V3_ is used
 
+---
+
+**Component diagram**
+
+The general component diagram 
+
+![image](https://github.com/AlexandrFirst/ESport/assets/50964369/e07206bb-5082-4065-8526-aff7f0f5c242)
+
 # Deploy
